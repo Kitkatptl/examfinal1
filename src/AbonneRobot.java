@@ -16,5 +16,6 @@ public class AbonneRobot implements Abonne {
 
     private void archiverStatut(String statut) {
         System.out.println("Le statut a été archivé dans la base de données du robot " + id_robot);
+
     }
 }
